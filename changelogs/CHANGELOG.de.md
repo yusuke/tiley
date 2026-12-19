@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [5.3.3] - 2026-12-19
+
+### Hinzugefügt
+
+- Schalter „Überlappende Bereiche erlauben“ unter Einstellungen → Raster, unterhalb von Abstand. Ist er aktiv, dürfen beim Bearbeiten eines Layouts auf dem Raster gezogene Bereiche die vorhandenen Bereiche überlappen. Standardmäßig ist er aus. Wird er später wieder ausgeschaltet, bleiben bereits gespeicherte Layouts mit überlappenden Bereichen erhalten.
+
 ## [5.3.2] - 2026-09-15
 
 ### Behoben

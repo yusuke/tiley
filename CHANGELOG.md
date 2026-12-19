@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.3.3] - 2026-12-19
+
+### Added
+
+- A "Allow overlapping areas" switch in Settings → Grid, below Gap. When it is on, rectangles dragged on the grid while editing a layout can overlap the layout's existing rectangles. It is off by default. Turning it off later does not change layouts already saved with overlapping rectangles.
+
 ## [5.3.2] - 2026-09-15
 
 ### Fixed
@@ -942,7 +948,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - Localization: English, Japanese, Korean, Simplified Chinese, Traditional Chinese
 
 
-[Unreleased]: https://github.com/yusuke/tiley/compare/v5.3.2...HEAD
+[Unreleased]: https://github.com/yusuke/tiley/compare/v5.3.3...HEAD
+[5.3.3]: https://github.com/yusuke/tiley/releases/tag/v5.3.3
 [5.3.2]: https://github.com/yusuke/tiley/releases/tag/v5.3.2
 [5.3.1]: https://github.com/yusuke/tiley/releases/tag/v5.3.1
 [5.3.0]: https://github.com/yusuke/tiley/releases/tag/v5.3.0

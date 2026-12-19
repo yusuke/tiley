@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [5.3.3] - 2026-12-19
+
+### Adicionado
+
+- Chave "Permitir áreas sobrepostas" em Configurações → Grade, abaixo de Espaçamento. Quando ativada, as áreas arrastadas na grade durante a edição de um layout podem se sobrepor às áreas existentes. Fica desativada por padrão. Desativá-la depois não altera os layouts já salvos com áreas sobrepostas.
+
 ## [5.3.2] - 2026-09-15
 
 ### Corrigido

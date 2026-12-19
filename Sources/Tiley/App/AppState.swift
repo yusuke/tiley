@@ -76,6 +76,7 @@ final class AppState: NSObject, NSMenuDelegate {
         var dockIconVisible: Bool
         var quitAppOnLastWindowClose: Bool
         var showNearIcon: Bool
+        var allowOverlappingSelections: Bool
         var enableDebugLog: Bool
         var debugSimulateUpdate: Bool
         var displayShortcutSettings: DisplayShortcutSettings
@@ -207,6 +208,15 @@ final class AppState: NSObject, NSMenuDelegate {
         didSet {
             guard !isLoadingSettings else { return }
             UserDefaults.standard.set(showNearIcon, forKey: UserDefaultsKey.showNearIcon)
+        }
+    }
+    /// When true, a new rectangle dragged while editing a layout preset may
+    /// overlap the preset's existing rectangles. Turning this off only
+    /// affects future drags — already-saved overlapping rectangles are kept.
+    var allowOverlappingSelections = false {
+        didSet {
+            guard !isLoadingSettings else { return }
+            UserDefaults.standard.set(allowOverlappingSelections, forKey: UserDefaultsKey.allowOverlappingSelections)
         }
     }
     var displayShortcutSettings = DisplayShortcutSettings.default
@@ -615,6 +625,7 @@ final class AppState: NSObject, NSMenuDelegate {
             dockIconVisible: dockIconVisible,
             quitAppOnLastWindowClose: quitAppOnLastWindowClose,
             showNearIcon: showNearIcon,
+            allowOverlappingSelections: allowOverlappingSelections,
             enableDebugLog: enableDebugLog,
             debugSimulateUpdate: debugSimulateUpdate,
             displayShortcutSettings: displayShortcutSettings
@@ -1145,6 +1156,9 @@ final class AppState: NSObject, NSMenuDelegate {
         if settings.menuIconVisible != current.menuIconVisible { setMenuIconVisible(settings.menuIconVisible) }
         if settings.dockIconVisible != current.dockIconVisible { setDockIconVisible(settings.dockIconVisible) }
         if settings.showNearIcon != current.showNearIcon { showNearIcon = settings.showNearIcon }
+        if settings.allowOverlappingSelections != current.allowOverlappingSelections {
+            allowOverlappingSelections = settings.allowOverlappingSelections
+        }
         if settings.quitAppOnLastWindowClose != current.quitAppOnLastWindowClose {
             quitAppOnLastWindowClose = settings.quitAppOnLastWindowClose
         }

@@ -59,6 +59,10 @@ struct LayoutGridWorkspaceView: View {
     /// Called when the user clicks the unassign "x" that appears over an
     /// assigned slot on hover.
     var onUnassignApp: ((_ selectionIndex: Int) -> Void)?
+    /// When true, a drag may start on and overlap existing committed
+    /// selections. When false (default), overlapping drags are rendered as
+    /// invalid and are not committed.
+    var allowsOverlap: Bool = false
     /// When true, drag interactions are disabled and a "No windows" message is shown.
     var isDragDisabled: Bool = false
     let onSelectionChange: (GridSelection?) -> Void
@@ -586,7 +590,7 @@ struct LayoutGridWorkspaceView: View {
                         let cell = cell(at: value.location, cellWidth: cellWidth, cellHeight: cellHeight)
                         if dragStart == nil {
                             let isEditMode = onDeleteSelection != nil
-                            if isEditMode && cellIsOccupied(row: cell.row, column: cell.column) {
+                            if isEditMode && !allowsOverlap && cellIsOccupied(row: cell.row, column: cell.column) {
                                 isInvalidDrag = true
                                 isDragging = false
                                 return
@@ -782,8 +786,9 @@ struct LayoutGridWorkspaceView: View {
     }
 
     /// Whether the current drag selection overlaps any committed selection.
+    /// Always false when `allowsOverlap` is enabled.
     private var dragOverlapsCommitted: Bool {
-        guard let drag = activeSelection?.normalized else { return false }
+        guard !allowsOverlap, let drag = activeSelection?.normalized else { return false }
         return committedSelections.contains { drag.overlaps($0) }
     }
 

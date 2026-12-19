@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [5.3.3] - 2026-12-19
+
+### Aggiunto
+
+- Interruttore «Consenti aree sovrapposte» in Impostazioni → Griglia, sotto Spaziatura. Quando è attivo, le aree trascinate sulla griglia durante la modifica di un layout possono sovrapporsi a quelle esistenti. È disattivato per impostazione predefinita. Disattivarlo in seguito non modifica i layout già salvati con aree sovrapposte.
+
 ## [5.3.2] - 2026-09-15
 
 ### Corretto

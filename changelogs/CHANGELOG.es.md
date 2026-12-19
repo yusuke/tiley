@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [5.3.3] - 2026-12-19
+
+### Añadido
+
+- Interruptor «Permitir áreas superpuestas» en Ajustes → Cuadrícula, debajo de Espacio. Si está activado, las áreas que se arrastran en la cuadrícula al editar un diseño pueden superponerse a las ya existentes. Está desactivado de forma predeterminada. Desactivarlo después no modifica los diseños ya guardados con áreas superpuestas.
+
 ## [5.3.2] - 2026-09-15
 
 ### Corregido

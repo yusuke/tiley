@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [5.3.3] - 2026-12-19
+
+### Ajouté
+
+- Interrupteur « Autoriser le chevauchement des zones » dans Réglages → Grille, sous Espacement. Lorsqu'il est activé, les zones tracées sur la grille pendant l'édition d'une disposition peuvent chevaucher les zones existantes. Il est désactivé par défaut. Le désactiver ensuite ne modifie pas les dispositions déjà enregistrées avec des zones qui se chevauchent.
+
 ## [5.3.2] - 2026-09-15
 
 ### Corrigé

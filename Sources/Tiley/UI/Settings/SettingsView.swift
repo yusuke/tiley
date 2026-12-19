@@ -181,6 +181,16 @@ struct SettingsView: View {
 
                     Divider().opacity(0.4)
 
+                    TahoeSettingsRow(label: NSLocalizedString("Allow overlapping areas", comment: "Settings toggle: allow layout rectangles to overlap when dragging on the grid"), systemImage: "square.on.square", iconAlignment: .center) {
+                        Toggle("", isOn: $draftSettings.allowOverlappingSelections)
+                            .toggleStyle(.switch)
+                            .controlSize(.mini)
+                            .labelsHidden()
+                    }
+                    .padding(.vertical, 4)
+
+                    Divider().opacity(0.4)
+
                     HStack {
                         Spacer()
                         Button("Reset Grid to Default") {

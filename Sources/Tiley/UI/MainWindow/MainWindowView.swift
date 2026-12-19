@@ -1238,6 +1238,7 @@ struct MainWindowView: View {
                                 ofPresetID: editingID
                             )
                         },
+                        allowsOverlap: appState.allowOverlappingSelections,
                         isDragDisabled: appState.activeLayoutTarget == nil,
                         onSelectionChange: { selection in
                             if editingPresetID == nil {
