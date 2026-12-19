@@ -3,6 +3,65 @@
     <channel>
         <title>Tiley</title>
         <item>
+            <title>5.3.4</title>
+            <description xml:lang="ru"><![CDATA[<h3>Исправлено</h3>
+<ul>
+<li>При щелчке по значку в строке меню окно Tiley могло открываться рядом с Dock, а не под значком.</li>
+</ul>]]></description>
+            <description xml:lang="pt-BR"><![CDATA[<h3>Corrigido</h3>
+<ul>
+<li>Clicar no ícone da barra de menus podia abrir a janela do Tiley ao lado do Dock em vez de abaixo do ícone.</li>
+</ul>]]></description>
+            <description xml:lang="it"><![CDATA[<h3>Corretto</h3>
+<ul>
+<li>Facendo clic sull'icona nella barra dei menu, la finestra di Tiley poteva aprirsi accanto al Dock invece che sotto l'icona.</li>
+</ul>]]></description>
+            <description xml:lang="fr"><![CDATA[<h3>Corrigé</h3>
+<ul>
+<li>Un clic sur l'icône de la barre des menus pouvait ouvrir la fenêtre de Tiley à côté du Dock au lieu de sous l'icône.</li>
+</ul>]]></description>
+            <description xml:lang="es"><![CDATA[<h3>Corregido</h3>
+<ul>
+<li>Al hacer clic en el icono de la barra de menús, la ventana de Tiley podía abrirse junto al Dock en lugar de debajo del icono.</li>
+</ul>]]></description>
+            <description xml:lang="de"><![CDATA[<h3>Behoben</h3>
+<ul>
+<li>Ein Klick auf das Menüleistensymbol konnte das Tiley-Fenster neben dem Dock statt unter dem Symbol öffnen.</li>
+</ul>]]></description>
+            <description xml:lang="zh-Hant"><![CDATA[<h3>修正</h3>
+<ul>
+<li>修正了點按選單列圖像後 Tiley 視窗有時會在 Dock 旁邊而非圖像下方打開的問題。</li>
+</ul>]]></description>
+            <description xml:lang="zh-Hans"><![CDATA[<h3>修复</h3>
+<ul>
+<li>修复了点按菜单栏图标后 Tiley 窗口有时会在程序坞旁边而不是图标下方打开的问题。</li>
+</ul>]]></description>
+            <description xml:lang="ko"><![CDATA[<h3>수정</h3>
+<ul>
+<li>메뉴 막대 아이콘을 클릭하면 Tiley 창이 아이콘 아래가 아닌 Dock 옆에서 열리는 문제를 수정했습니다.</li>
+</ul>]]></description>
+            <description xml:lang="ja"><![CDATA[<h3>修正</h3>
+<ul>
+<li>メニューバーのアイコンをクリックすると Tiley のウインドウがアイコンの下ではなく Dock の横から開くことがある問題を修正しました。</li>
+</ul>]]></description>
+            <description xml:lang="en"><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Clicking the menu bar icon could open Tiley's window next to the Dock instead of below the icon.</li>
+</ul>]]></description>
+            <pubDate>Sat, 19 Dec 2026 11:44:52 +0900</pubDate>
+            <sparkle:version>534</sparkle:version>
+            <sparkle:shortVersionString>5.3.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley-5.3.4.zip" length="6477917" type="application/octet-stream" sparkle:edSignature="apAHn0c3zQ1KYGIsTvegtZco+KcgylgQ8xZwuGazEyUVnTiE9wQMN6uEfyZFOr1cttsTO5YNj5O+BIbUaPiHCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley534-533.delta" sparkle:deltaFrom="533" length="279138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ovZ5QsYbTDiwnurvYx1l9Tvhri6dL70stmaCpw21d4fzzpFMu4KrHWGnZeTFlMbGk7sovMOqBmwc0FJVwFn7AA=="/>
+                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley534-532.delta" sparkle:deltaFrom="532" length="2448830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kCmonlGoa0Evtw4bGF7L0fGKCWhn+ZmIvNc9gqZOxXuuojF3pgoWEFCHwgNNtnVsb6/IMCLodqK4QVBMvCqGAQ=="/>
+                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley534-531.delta" sparkle:deltaFrom="531" length="2452654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dsxr+n7ONhI9lElWJHya8xLwoKlPXLChAlhOdAVMenfwKzxeT8OvmQjfqZN0NTZEhPpCG6M5w3FqUwX/Bv+bDg=="/>
+                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley534-530.delta" sparkle:deltaFrom="530" length="2461062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rH0xgX0n6rlTqSO0fWlcqjnChoj8sc2jwNToNPJgyYz6BReLD+/oNst7vVOJOm53ecuKSaP4Zyz2YAxm+VGnBg=="/>
+                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley534-521.delta" sparkle:deltaFrom="521" length="2725186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VMnS+AYDzl/KQf+U+gVmra6aAyMPn4OJHJ5tsBEXvb0wP1GpucTmgQU2VNBh/HFeJfLWh9ayLxvmpDL+ujEHBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>5.3.3</title>
             <description xml:lang="ru"><![CDATA[<h3>Добавлено</h3>
 <ul>
@@ -48,11 +107,51 @@
 <ul>
 <li>A "Allow overlapping areas" switch in Settings → Grid, below Gap. When it is on, rectangles dragged on the grid while editing a layout can overlap the layout's existing rectangles. It is off by default. Turning it off later does not change layouts already saved with overlapping rectangles.</li>
 </ul>]]></description>
+            <description xml:lang="pt-BR"><![CDATA[<h3>Adicionado</h3>
+<ul>
+<li>Chave "Permitir áreas sobrepostas" em Configurações → Grade, abaixo de Espaçamento. Quando ativada, as áreas arrastadas na grade durante a edição de um layout podem se sobrepor às áreas existentes. Fica desativada por padrão. Desativá-la depois não altera os layouts já salvos com áreas sobrepostas.</li>
+</ul>]]></description>
+            <description xml:lang="it"><![CDATA[<h3>Aggiunto</h3>
+<ul>
+<li>Interruttore «Consenti aree sovrapposte» in Impostazioni → Griglia, sotto Spaziatura. Quando è attivo, le aree trascinate sulla griglia durante la modifica di un layout possono sovrapporsi a quelle esistenti. È disattivato per impostazione predefinita. Disattivarlo in seguito non modifica i layout già salvati con aree sovrapposte.</li>
+</ul>]]></description>
+            <description xml:lang="fr"><![CDATA[<h3>Ajouté</h3>
+<ul>
+<li>Interrupteur « Autoriser le chevauchement des zones » dans Réglages → Grille, sous Espacement. Lorsqu'il est activé, les zones tracées sur la grille pendant l'édition d'une disposition peuvent chevaucher les zones existantes. Il est désactivé par défaut. Le désactiver ensuite ne modifie pas les dispositions déjà enregistrées avec des zones qui se chevauchent.</li>
+</ul>]]></description>
+            <description xml:lang="es"><![CDATA[<h3>Añadido</h3>
+<ul>
+<li>Interruptor «Permitir áreas superpuestas» en Ajustes → Cuadrícula, debajo de Espacio. Si está activado, las áreas que se arrastran en la cuadrícula al editar un diseño pueden superponerse a las ya existentes. Está desactivado de forma predeterminada. Desactivarlo después no modifica los diseños ya guardados con áreas superpuestas.</li>
+</ul>]]></description>
+            <description xml:lang="de"><![CDATA[<h3>Hinzugefügt</h3>
+<ul>
+<li>Schalter „Überlappende Bereiche erlauben“ unter Einstellungen → Raster, unterhalb von Abstand. Ist er aktiv, dürfen beim Bearbeiten eines Layouts auf dem Raster gezogene Bereiche die vorhandenen Bereiche überlappen. Standardmäßig ist er aus. Wird er später wieder ausgeschaltet, bleiben bereits gespeicherte Layouts mit überlappenden Bereichen erhalten.</li>
+</ul>]]></description>
+            <description xml:lang="zh-Hant"><![CDATA[<h3>新增</h3>
+<ul>
+<li>在設定的「網格」中「間距」下方新增「允許區域重疊」開關。開啟後，編輯佈局時在網格上拖曳建立的區域可以與既有區域重疊。預設為關閉。之後再關閉，已儲存的包含重疊區域的佈局也會保留。</li>
+</ul>]]></description>
+            <description xml:lang="zh-Hans"><![CDATA[<h3>新增</h3>
+<ul>
+<li>在设置的“网格”中“间距”下方新增“允许区域重叠”开关。开启后，编辑布局时在网格上拖动创建的区域可以与已有区域重叠。默认关闭。之后再关闭，已保存的包含重叠区域的布局也会保留。</li>
+</ul>]]></description>
+            <description xml:lang="ko"><![CDATA[<h3>추가</h3>
+<ul>
+<li>설정의 "그리드"에서 "간격" 아래에 "영역 겹침 허용" 스위치를 추가했습니다. 켜면 레이아웃을 편집하는 동안 그리드를 드래그해 만드는 영역을 기존 영역과 겹칠 수 있습니다. 기본값은 꺼짐입니다. 나중에 끄더라도 겹치는 영역이 있는 레이아웃은 그대로 유지됩니다.</li>
+</ul>]]></description>
+            <description xml:lang="ja"><![CDATA[<h3>追加</h3>
+<ul>
+<li>設定の「グリッド」の「間隔」の下に「領域の重なりを許可」スイッチを追加しました。オンにすると、レイアウトの編集中にグリッドをドラッグして作る領域を、既存の領域と重ねられます。デフォルトはオフです。後でオフに戻しても、重なりを含むレイアウトはそのまま残ります。</li>
+</ul>]]></description>
+            <description xml:lang="en"><![CDATA[<h3>Added</h3>
+<ul>
+<li>A "Allow overlapping areas" switch in Settings → Grid, below Gap. When it is on, rectangles dragged on the grid while editing a layout can overlap the layout's existing rectangles. It is off by default. Turning it off later does not change layouts already saved with overlapping rectangles.</li>
+</ul>]]></description>
             <pubDate>Sat, 19 Dec 2026 11:25:18 +0900</pubDate>
             <sparkle:version>533</sparkle:version>
             <sparkle:shortVersionString>5.3.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.3/Tiley-5.3.3.zip" length="6476672" type="application/octet-stream" sparkle:edSignature="1U2iAbKYrtYv29TP7M/iC/rFIOVP289BofkMYSiisiAImCyccmeibYpRcdP6rKTEB0Egzq8QCA67rtKDALkTCA=="/>
+            <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley-5.3.3.zip" length="6476672" type="application/octet-stream" sparkle:edSignature="1U2iAbKYrtYv29TP7M/iC/rFIOVP289BofkMYSiisiAImCyccmeibYpRcdP6rKTEB0Egzq8QCA67rtKDALkTCA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.3/Tiley533-532.delta" sparkle:deltaFrom="532" length="2444178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DkTqLwVz9Z58YSKEUa0/4f9ugwU+30t5dERPQxPjcJ/YcnjrJrOeVbTmJ3BEQYH9EH4sTayEmJfIxRRPJ+jODQ=="/>
                 <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.3/Tiley533-531.delta" sparkle:deltaFrom="531" length="2447502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gfSUiNbm5UKf2hnx5b19asfzU75pyV+gaFnYdZjsbTjQVjrtcGxuaoCZSkYKvjswNCLp9jrUNw9A+UspPcDRAA=="/>
@@ -147,156 +246,57 @@
 <ul>
 <li>Global layout shortcuts could move the window Tiley arranged last instead of the active window. Since 5.3.0, finding the target window reused the window list from when Tiley's window was last open, and that list goes stale after it closes. Global shortcuts now check the current window list.</li>
 </ul>]]></description>
+            <description xml:lang="pt-BR"><![CDATA[<h3>Corrigido</h3>
+<ul>
+<li>Os atalhos globais de layout podiam mover a última janela organizada pelo Tiley em vez da janela ativa. Desde a versão 5.3.0, a busca da janela de destino reutilizava a lista de janelas da última vez que a janela do Tiley foi aberta, e essa lista deixa de ser atualizada depois que ela fecha. Agora os atalhos globais verificam a lista de janelas atual.</li>
+</ul>]]></description>
+            <description xml:lang="it"><![CDATA[<h3>Corretto</h3>
+<ul>
+<li>Le scorciatoie globali di layout potevano spostare l'ultima finestra sistemata da Tiley invece della finestra attiva. Dalla versione 5.3.0 la ricerca della finestra di destinazione riutilizzava l'elenco delle finestre dell'ultima apertura della finestra di Tiley, e quell'elenco non viene più aggiornato dopo la chiusura. Ora le scorciatoie globali controllano l'elenco attuale delle finestre.</li>
+</ul>]]></description>
+            <description xml:lang="fr"><![CDATA[<h3>Corrigé</h3>
+<ul>
+<li>Les raccourcis globaux de disposition pouvaient déplacer la dernière fenêtre placée par Tiley au lieu de la fenêtre active. Depuis la version 5.3.0, la recherche de la fenêtre cible réutilisait la liste des fenêtres de la dernière ouverture de la fenêtre de Tiley, et cette liste n'est plus mise à jour après sa fermeture. Les raccourcis globaux vérifient désormais la liste actuelle des fenêtres.</li>
+</ul>]]></description>
+            <description xml:lang="es"><![CDATA[<h3>Corregido</h3>
+<ul>
+<li>Los atajos globales de disposición podían mover la última ventana que Tiley había colocado en lugar de la ventana activa. Desde la versión 5.3.0, la búsqueda de la ventana de destino reutilizaba la lista de ventanas de la última vez que se abrió la ventana de Tiley, y esa lista deja de actualizarse al cerrarla. Ahora los atajos globales comprueban la lista de ventanas actual.</li>
+</ul>]]></description>
+            <description xml:lang="de"><![CDATA[<h3>Behoben</h3>
+<ul>
+<li>Globale Layout-Tastenkürzel konnten statt des aktiven Fensters das zuletzt von Tiley angeordnete Fenster verschieben. Seit 5.3.0 nutzte die Suche nach dem Zielfenster die Fensterliste vom letzten Öffnen des Tiley-Fensters, und diese Liste wird nach dem Schließen nicht mehr aktualisiert. Globale Tastenkürzel prüfen jetzt die aktuelle Fensterliste.</li>
+</ul>]]></description>
+            <description xml:lang="zh-Hant"><![CDATA[<h3>修正</h3>
+<ul>
+<li>修正了全域佈局快速鍵有時作用於上一次由 Tiley 排列的視窗，而非目前使用中視窗的問題。自 5.3.0 起，尋找目標視窗時會沿用上次開啟 Tiley 視窗時的視窗列表，而該列表在關閉後不再更新。現在全域快速鍵會依據目前的視窗列表進行判斷。</li>
+</ul>]]></description>
+            <description xml:lang="zh-Hans"><![CDATA[<h3>修复</h3>
+<ul>
+<li>修复了全局布局快捷键有时作用于上一次由 Tiley 排列的窗口，而不是当前活动窗口的问题。自 5.3.0 起，查找目标窗口时会沿用上次打开 Tiley 窗口时的窗口列表，而该列表在关闭后不再更新。现在全局快捷键会根据当前的窗口列表进行判断。</li>
+</ul>]]></description>
+            <description xml:lang="ko"><![CDATA[<h3>수정</h3>
+<ul>
+<li>전역 레이아웃 단축키가 활성 창이 아니라 Tiley로 마지막에 배치한 창에 적용될 수 있던 문제를 수정했습니다. 5.3.0부터 대상 창을 찾을 때 Tiley 창을 마지막으로 열었을 때의 창 목록을 사용했는데, 이 목록은 창을 닫은 뒤에는 갱신되지 않습니다. 이제 전역 단축키는 현재 창 목록으로 대상을 확인합니다.</li>
+</ul>]]></description>
+            <description xml:lang="ja"><![CDATA[<h3>修正</h3>
+<ul>
+<li>グローバルのレイアウトショートカットが、アクティブなウインドウではなく、直前に Tiley で配置したウインドウに適用されることがある問題を修正しました。5.3.0 から、対象ウインドウの判定に Tiley のウインドウを最後に開いたときのウインドウ一覧を使っていましたが、この一覧は閉じた後は更新されません。グローバルショートカットでは現在のウインドウ一覧で判定するようになりました。</li>
+</ul>]]></description>
+            <description xml:lang="en"><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Global layout shortcuts could move the window Tiley arranged last instead of the active window. Since 5.3.0, finding the target window reused the window list from when Tiley's window was last open, and that list goes stale after it closes. Global shortcuts now check the current window list.</li>
+</ul>]]></description>
             <pubDate>Tue, 15 Sep 2026 11:52:25 +0900</pubDate>
             <sparkle:version>532</sparkle:version>
             <sparkle:shortVersionString>5.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.3/Tiley-5.3.2.zip" length="6449986" type="application/octet-stream" sparkle:edSignature="feclvgOtAqrgaL3SpMX7AwKfPwX6FewVK/wVLZDcx/6R+Wz8EtKtzO+uVdsqlU3AKETYvKJgz+Idbn/nZLPaDw=="/>
+            <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.4/Tiley-5.3.2.zip" length="6449986" type="application/octet-stream" sparkle:edSignature="feclvgOtAqrgaL3SpMX7AwKfPwX6FewVK/wVLZDcx/6R+Wz8EtKtzO+uVdsqlU3AKETYvKJgz+Idbn/nZLPaDw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.2/Tiley532-531.delta" sparkle:deltaFrom="531" length="237058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NWOkCCSsRn65OKVY9zvpa/I6hZBKCHnkbeR0wxFIMeMMDmp9YrC1X6Dg7jQddhVSMJqxPh4Wb2lemBAco6HkBA=="/>
                 <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.2/Tiley532-530.delta" sparkle:deltaFrom="530" length="343090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OVOKksSY2v2cI6nSuUJJROhGGD7tIcw/Jca4SlwZbhgF29PI01x6nuNm3HIw+aRZH3tLZHdlvE1+N/vRSgiuCA=="/>
                 <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.2/Tiley532-521.delta" sparkle:deltaFrom="521" length="1265870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mpttNR+I/KZtY2dBjkxE4ejFnQy7iBE4FNcrz9k9UJHHPPKY9cSfxwqUtjXempmX4IZurz1hd7SqfyF0SKHHAA=="/>
                 <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.2/Tiley532-520.delta" sparkle:deltaFrom="520" length="1270382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EvYMs0zmVFpqYVVqjZTMs43TIr1h/7U3mBo/fHU5S4XKjHxxXlF8EV9fanKiCmFLfR4S0HDV9y2sfIipYiM4CA=="/>
                 <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.2/Tiley532-519.delta" sparkle:deltaFrom="519" length="2410894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aOaIhyXOkSHnbDCkjZLl2ew9BL3orrR9413AhC4dPAsyPDskvUbFj90visArj+KdYXA6NQPWZmYSR27fvuRbAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>5.3.1</title>
-            <description xml:lang="ru"><![CDATA[<h3>Исправлено</h3>
-<ul>
-<li>Глобальное сочетание клавиш «Показать Tiley» не удавалось надёжно очистить или изменить. При очистке внутреннее значение «нет сочетания» (его код клавиши совпадает с `A`) регистрировалось как простая `A`, и обычный набор текста открывал Tiley. Кроме того, выход из окна настроек любым способом, кроме кнопки «Назад» — щелчок по значку в строке меню, переключение на другое приложение, закрытие окна или «Завершить Tiley», — молча отбрасывал все несохранённые изменения, поэтому прежнее сочетание оставалось в UserDefaults и продолжало действовать. Теперь очищенное сочетание не регистрируется, а изменения настроек сохраняются при любом способе выхода.</li>
-</ul>]]></description>
-            <description xml:lang="pt-BR"><![CDATA[<h3>Corrigido</h3>
-<ul>
-<li>O atalho global "Mostrar Tiley" não podia ser limpo nem alterado de forma confiável. Ao limpá-lo, o valor interno "sem atalho" (cujo código de tecla é o mesmo de `A`) era registrado como um `A` sem modificadores, então digitar normalmente abria o Tiley. Além disso, sair da janela de ajustes por qualquer caminho que não fosse o botão Voltar — clicar no ícone da barra de menus, alternar para outro app, fechar a janela ou "Encerrar Tiley" — descartava silenciosamente todas as alterações não salvas, e o atalho anterior continuava ativo e no UserDefaults. Agora um atalho limpo não é registrado, e as alterações são salvas por qualquer caminho de saída dos ajustes.</li>
-</ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Corretto</h3>
-<ul>
-<li>La scorciatoia globale «Mostra Tiley» non poteva essere cancellata o modificata in modo affidabile. Cancellandola veniva registrato il valore interno «nessuna scorciatoia» (il cui codice tasto coincide con quello di `A`) come una semplice `A`, quindi la normale digitazione apriva Tiley. Inoltre, uscire dalla finestra delle impostazioni in qualsiasi modo diverso dal pulsante Indietro — clic sull'icona nella barra dei menu, passaggio a un'altra app, chiusura della finestra o «Esci da Tiley» — scartava silenziosamente tutte le modifiche non salvate, così la scorciatoia precedente restava attiva e in UserDefaults. Ora una scorciatoia cancellata non viene registrata e le modifiche vengono salvate in qualunque modo si esca dalle impostazioni.</li>
-</ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Corrigé</h3>
-<ul>
-<li>Le raccourci global « Afficher Tiley » ne pouvait pas être effacé ni modifié de façon fiable. L'effacer enregistrait la valeur interne « aucun raccourci » (dont le code de touche est celui de `A`) comme un simple `A`, si bien que la frappe normale ouvrait Tiley. Par ailleurs, quitter la fenêtre des réglages autrement que par le bouton Retour — clic sur l'icône de la barre des menus, passage à une autre app, fermeture de la fenêtre ou « Quitter Tiley » — abandonnait silencieusement toutes les modifications non enregistrées : l'ancien raccourci restait actif et dans UserDefaults. Un raccourci effacé n'est désormais plus enregistré, et les modifications sont sauvegardées quelle que soit la façon de quitter les réglages.</li>
-</ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Corregido</h3>
-<ul>
-<li>El atajo global «Mostrar Tiley» no se podía borrar ni cambiar de forma fiable. Al borrarlo se registraba el valor interno «sin atajo» (cuyo código de tecla coincide con el de `A`) como una `A` sin modificadores, por lo que escribir normalmente abría Tiley. Además, salir de la ventana de ajustes por cualquier vía distinta del botón Atrás —hacer clic en el icono de la barra de menús, cambiar a otra app, cerrar la ventana o pulsar «Salir de Tiley»— descartaba en silencio todos los cambios no guardados, de modo que el atajo anterior seguía activo y en UserDefaults. Ahora un atajo borrado no se registra, y los cambios se guardan por cualquier vía de salida de los ajustes.</li>
-</ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Behoben</h3>
-<ul>
-<li>Das globale Tastenkürzel „Tiley anzeigen“ ließ sich nicht zuverlässig löschen oder ändern. Beim Löschen wurde der interne „kein Kürzel“-Wert (dessen Keycode dem von `A` entspricht) als nacktes `A` registriert, sodass normales Tippen Tiley öffnete. Außerdem verwarf jeder andere Weg aus dem Einstellungsfenster als der Zurück-Knopf — Klick auf das Menüleistensymbol, Wechsel zu einer anderen App, Schließen des Fensters oder „Tiley beenden“ — stillschweigend alle ungesicherten Änderungen, sodass das vorherige Kürzel in UserDefaults blieb und aktiv war. Ein gelöschtes Kürzel wird jetzt nicht mehr registriert, und Änderungen werden auf jedem Weg aus den Einstellungen gesichert.</li>
-</ul>]]></description>
-            <description xml:lang="zh-Hant"><![CDATA[<h3>修正</h3>
-<ul>
-<li>修正了全域快速鍵「顯示 Tiley」無法可靠清除或變更的問題。清除後會把內部的「未設定」值（其鍵碼與 `A` 相同）直接註冊為快速鍵，導致正常打字就會開啟 Tiley。此外，透過「返回」按鈕以外的方式離開設定畫面（點選選單列圖示、切換到其他 App、關閉視窗或「結束 Tiley」）會默默捨棄所有未儲存的變更，舊快速鍵仍保留在 UserDefaults 中並持續生效。現在已清除的快速鍵不再註冊，無論以何種方式離開設定畫面，變更都會被儲存。</li>
-</ul>]]></description>
-            <description xml:lang="zh-Hans"><![CDATA[<h3>修复</h3>
-<ul>
-<li>修复了全局快捷键“显示 Tiley”无法可靠清除或更改的问题。清除后会把内部的“未设置”值（其键码与 `A` 相同）直接注册为快捷键，导致正常打字就会打开 Tiley。此外，通过“返回”按钮以外的方式离开设置界面（点击菜单栏图标、切换到其他应用、关闭窗口或“退出 Tiley”）会悄悄丢弃所有未保存的更改，旧快捷键仍保留在 UserDefaults 中并继续生效。现在已清除的快捷键不再注册，无论以何种方式离开设置界面，更改都会被保存。</li>
-</ul>]]></description>
-            <description xml:lang="ko"><![CDATA[<h3>수정</h3>
-<ul>
-<li>전역 단축키 "Tiley 표시"를 안정적으로 지우거나 변경할 수 없던 문제를 수정했습니다. 단축키를 지우면 내부의 "미설정" 값(키 코드가 `A`와 동일)이 그대로 등록되어 일반 타이핑만으로 Tiley가 열렸습니다. 또한 설정 화면을 뒤로 버튼 이외의 방법(메뉴 막대 아이콘 클릭, 다른 앱으로 전환, 창 닫기, "Tiley 종료")으로 벗어나면 저장되지 않은 변경 사항이 모두 버려져 이전 단축키가 UserDefaults에 남아 계속 동작했습니다. 이제 지운 단축키는 등록되지 않으며, 설정 변경은 어떤 경로로 화면을 벗어나도 저장됩니다.</li>
-</ul>]]></description>
-            <description xml:lang="ja"><![CDATA[<h3>修正</h3>
-<ul>
-<li>グローバルショートカット「Tiley を表示」を確実にクリア・変更できない問題を修正しました。クリアすると内部の「未設定」値（キーコードが `A` と同じ）がそのまま登録され、通常のタイピングで Tiley が開いてしまっていました。また、設定画面を「戻る」ボタン以外の方法（メニューバーアイコンのクリック、他アプリへの切り替え、ウインドウを閉じる、「Tiley を終了」）で離れると、未保存の変更がすべて破棄され、以前のショートカットが UserDefaults に残ったまま有効になっていました。クリアしたショートカットは登録されなくなり、設定の変更はどの経路で画面を離れても保存されるようになりました。</li>
-</ul>]]></description>
-            <description xml:lang="en"><![CDATA[<h3>Fixed</h3>
-<ul>
-<li>The global "Show Tiley" shortcut could not be reliably cleared or changed. Clearing it actually registered a bare `A` key (the internal "no shortcut" value shares its key code with `A`), so ordinary typing opened Tiley. Separately, leaving the settings sheet by any route other than the Back button — clicking the menu bar icon, switching to another app, closing the window, or pressing "Quit Tiley" — silently discarded every unsaved change, so the previous shortcut stayed active and in UserDefaults. A cleared shortcut is now left unregistered, and settings edits are saved on every way out of the sheet.</li>
-</ul>]]></description>
-            <description xml:lang="pt-BR"><![CDATA[<h3>Corrigido</h3>
-<ul>
-<li>O atalho global "Mostrar Tiley" não podia ser limpo nem alterado de forma confiável. Ao limpá-lo, o valor interno "sem atalho" (cujo código de tecla é o mesmo de `A`) era registrado como um `A` sem modificadores, então digitar normalmente abria o Tiley. Além disso, sair da janela de ajustes por qualquer caminho que não fosse o botão Voltar — clicar no ícone da barra de menus, alternar para outro app, fechar a janela ou "Encerrar Tiley" — descartava silenciosamente todas as alterações não salvas, e o atalho anterior continuava ativo e no UserDefaults. Agora um atalho limpo não é registrado, e as alterações são salvas por qualquer caminho de saída dos ajustes.</li>
-</ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Corretto</h3>
-<ul>
-<li>La scorciatoia globale «Mostra Tiley» non poteva essere cancellata o modificata in modo affidabile. Cancellandola veniva registrato il valore interno «nessuna scorciatoia» (il cui codice tasto coincide con quello di `A`) come una semplice `A`, quindi la normale digitazione apriva Tiley. Inoltre, uscire dalla finestra delle impostazioni in qualsiasi modo diverso dal pulsante Indietro — clic sull'icona nella barra dei menu, passaggio a un'altra app, chiusura della finestra o «Esci da Tiley» — scartava silenziosamente tutte le modifiche non salvate, così la scorciatoia precedente restava attiva e in UserDefaults. Ora una scorciatoia cancellata non viene registrata e le modifiche vengono salvate in qualunque modo si esca dalle impostazioni.</li>
-</ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Corrigé</h3>
-<ul>
-<li>Le raccourci global « Afficher Tiley » ne pouvait pas être effacé ni modifié de façon fiable. L'effacer enregistrait la valeur interne « aucun raccourci » (dont le code de touche est celui de `A`) comme un simple `A`, si bien que la frappe normale ouvrait Tiley. Par ailleurs, quitter la fenêtre des réglages autrement que par le bouton Retour — clic sur l'icône de la barre des menus, passage à une autre app, fermeture de la fenêtre ou « Quitter Tiley » — abandonnait silencieusement toutes les modifications non enregistrées : l'ancien raccourci restait actif et dans UserDefaults. Un raccourci effacé n'est désormais plus enregistré, et les modifications sont sauvegardées quelle que soit la façon de quitter les réglages.</li>
-</ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Corregido</h3>
-<ul>
-<li>El atajo global «Mostrar Tiley» no se podía borrar ni cambiar de forma fiable. Al borrarlo se registraba el valor interno «sin atajo» (cuyo código de tecla coincide con el de `A`) como una `A` sin modificadores, por lo que escribir normalmente abría Tiley. Además, salir de la ventana de ajustes por cualquier vía distinta del botón Atrás —hacer clic en el icono de la barra de menús, cambiar a otra app, cerrar la ventana o pulsar «Salir de Tiley»— descartaba en silencio todos los cambios no guardados, de modo que el atajo anterior seguía activo y en UserDefaults. Ahora un atajo borrado no se registra, y los cambios se guardan por cualquier vía de salida de los ajustes.</li>
-</ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Behoben</h3>
-<ul>
-<li>Das globale Tastenkürzel „Tiley anzeigen“ ließ sich nicht zuverlässig löschen oder ändern. Beim Löschen wurde der interne „kein Kürzel“-Wert (dessen Keycode dem von `A` entspricht) als nacktes `A` registriert, sodass normales Tippen Tiley öffnete. Außerdem verwarf jeder andere Weg aus dem Einstellungsfenster als der Zurück-Knopf — Klick auf das Menüleistensymbol, Wechsel zu einer anderen App, Schließen des Fensters oder „Tiley beenden“ — stillschweigend alle ungesicherten Änderungen, sodass das vorherige Kürzel in UserDefaults blieb und aktiv war. Ein gelöschtes Kürzel wird jetzt nicht mehr registriert, und Änderungen werden auf jedem Weg aus den Einstellungen gesichert.</li>
-</ul>]]></description>
-            <description xml:lang="zh-Hant"><![CDATA[<h3>修正</h3>
-<ul>
-<li>修正了全域快速鍵「顯示 Tiley」無法可靠清除或變更的問題。清除後會把內部的「未設定」值（其鍵碼與 `A` 相同）直接註冊為快速鍵，導致正常打字就會開啟 Tiley。此外，透過「返回」按鈕以外的方式離開設定畫面（點選選單列圖示、切換到其他 App、關閉視窗或「結束 Tiley」）會默默捨棄所有未儲存的變更，舊快速鍵仍保留在 UserDefaults 中並持續生效。現在已清除的快速鍵不再註冊，無論以何種方式離開設定畫面，變更都會被儲存。</li>
-</ul>]]></description>
-            <description xml:lang="zh-Hans"><![CDATA[<h3>修复</h3>
-<ul>
-<li>修复了全局快捷键“显示 Tiley”无法可靠清除或更改的问题。清除后会把内部的“未设置”值（其键码与 `A` 相同）直接注册为快捷键，导致正常打字就会打开 Tiley。此外，通过“返回”按钮以外的方式离开设置界面（点击菜单栏图标、切换到其他应用、关闭窗口或“退出 Tiley”）会悄悄丢弃所有未保存的更改，旧快捷键仍保留在 UserDefaults 中并继续生效。现在已清除的快捷键不再注册，无论以何种方式离开设置界面，更改都会被保存。</li>
-</ul>]]></description>
-            <description xml:lang="ko"><![CDATA[<h3>수정</h3>
-<ul>
-<li>전역 단축키 "Tiley 표시"를 안정적으로 지우거나 변경할 수 없던 문제를 수정했습니다. 단축키를 지우면 내부의 "미설정" 값(키 코드가 `A`와 동일)이 그대로 등록되어 일반 타이핑만으로 Tiley가 열렸습니다. 또한 설정 화면을 뒤로 버튼 이외의 방법(메뉴 막대 아이콘 클릭, 다른 앱으로 전환, 창 닫기, "Tiley 종료")으로 벗어나면 저장되지 않은 변경 사항이 모두 버려져 이전 단축키가 UserDefaults에 남아 계속 동작했습니다. 이제 지운 단축키는 등록되지 않으며, 설정 변경은 어떤 경로로 화면을 벗어나도 저장됩니다.</li>
-</ul>]]></description>
-            <description xml:lang="ja"><![CDATA[<h3>修正</h3>
-<ul>
-<li>グローバルショートカット「Tiley を表示」を確実にクリア・変更できない問題を修正しました。クリアすると内部の「未設定」値（キーコードが `A` と同じ）がそのまま登録され、通常のタイピングで Tiley が開いてしまっていました。また、設定画面を「戻る」ボタン以外の方法（メニューバーアイコンのクリック、他アプリへの切り替え、ウインドウを閉じる、「Tiley を終了」）で離れると、未保存の変更がすべて破棄され、以前のショートカットが UserDefaults に残ったまま有効になっていました。クリアしたショートカットは登録されなくなり、設定の変更はどの経路で画面を離れても保存されるようになりました。</li>
-</ul>]]></description>
-            <description xml:lang="en"><![CDATA[<h3>Fixed</h3>
-<ul>
-<li>The global "Show Tiley" shortcut could not be reliably cleared or changed. Clearing it actually registered a bare `A` key (the internal "no shortcut" value shares its key code with `A`), so ordinary typing opened Tiley. Separately, leaving the settings sheet by any route other than the Back button — clicking the menu bar icon, switching to another app, closing the window, or pressing "Quit Tiley" — silently discarded every unsaved change, so the previous shortcut stayed active and in UserDefaults. A cleared shortcut is now left unregistered, and settings edits are saved on every way out of the sheet.</li>
-</ul>]]></description>
-            <description xml:lang="pt-BR"><![CDATA[<h3>Corrigido</h3>
-<ul>
-<li>O atalho global "Mostrar Tiley" não podia ser limpo nem alterado de forma confiável. Ao limpá-lo, o valor interno "sem atalho" (cujo código de tecla é o mesmo de `A`) era registrado como um `A` sem modificadores, então digitar normalmente abria o Tiley. Além disso, sair da janela de ajustes por qualquer caminho que não fosse o botão Voltar — clicar no ícone da barra de menus, alternar para outro app, fechar a janela ou "Encerrar Tiley" — descartava silenciosamente todas as alterações não salvas, e o atalho anterior continuava ativo e no UserDefaults. Agora um atalho limpo não é registrado, e as alterações são salvas por qualquer caminho de saída dos ajustes.</li>
-</ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Corretto</h3>
-<ul>
-<li>La scorciatoia globale «Mostra Tiley» non poteva essere cancellata o modificata in modo affidabile. Cancellandola veniva registrato il valore interno «nessuna scorciatoia» (il cui codice tasto coincide con quello di `A`) come una semplice `A`, quindi la normale digitazione apriva Tiley. Inoltre, uscire dalla finestra delle impostazioni in qualsiasi modo diverso dal pulsante Indietro — clic sull'icona nella barra dei menu, passaggio a un'altra app, chiusura della finestra o «Esci da Tiley» — scartava silenziosamente tutte le modifiche non salvate, così la scorciatoia precedente restava attiva e in UserDefaults. Ora una scorciatoia cancellata non viene registrata e le modifiche vengono salvate in qualunque modo si esca dalle impostazioni.</li>
-</ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Corrigé</h3>
-<ul>
-<li>Le raccourci global « Afficher Tiley » ne pouvait pas être effacé ni modifié de façon fiable. L'effacer enregistrait la valeur interne « aucun raccourci » (dont le code de touche est celui de `A`) comme un simple `A`, si bien que la frappe normale ouvrait Tiley. Par ailleurs, quitter la fenêtre des réglages autrement que par le bouton Retour — clic sur l'icône de la barre des menus, passage à une autre app, fermeture de la fenêtre ou « Quitter Tiley » — abandonnait silencieusement toutes les modifications non enregistrées : l'ancien raccourci restait actif et dans UserDefaults. Un raccourci effacé n'est désormais plus enregistré, et les modifications sont sauvegardées quelle que soit la façon de quitter les réglages.</li>
-</ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Corregido</h3>
-<ul>
-<li>El atajo global «Mostrar Tiley» no se podía borrar ni cambiar de forma fiable. Al borrarlo se registraba el valor interno «sin atajo» (cuyo código de tecla coincide con el de `A`) como una `A` sin modificadores, por lo que escribir normalmente abría Tiley. Además, salir de la ventana de ajustes por cualquier vía distinta del botón Atrás —hacer clic en el icono de la barra de menús, cambiar a otra app, cerrar la ventana o pulsar «Salir de Tiley»— descartaba en silencio todos los cambios no guardados, de modo que el atajo anterior seguía activo y en UserDefaults. Ahora un atajo borrado no se registra, y los cambios se guardan por cualquier vía de salida de los ajustes.</li>
-</ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Behoben</h3>
-<ul>
-<li>Das globale Tastenkürzel „Tiley anzeigen“ ließ sich nicht zuverlässig löschen oder ändern. Beim Löschen wurde der interne „kein Kürzel“-Wert (dessen Keycode dem von `A` entspricht) als nacktes `A` registriert, sodass normales Tippen Tiley öffnete. Außerdem verwarf jeder andere Weg aus dem Einstellungsfenster als der Zurück-Knopf — Klick auf das Menüleistensymbol, Wechsel zu einer anderen App, Schließen des Fensters oder „Tiley beenden“ — stillschweigend alle ungesicherten Änderungen, sodass das vorherige Kürzel in UserDefaults blieb und aktiv war. Ein gelöschtes Kürzel wird jetzt nicht mehr registriert, und Änderungen werden auf jedem Weg aus den Einstellungen gesichert.</li>
-</ul>]]></description>
-            <description xml:lang="zh-Hant"><![CDATA[<h3>修正</h3>
-<ul>
-<li>修正了全域快速鍵「顯示 Tiley」無法可靠清除或變更的問題。清除後會把內部的「未設定」值（其鍵碼與 `A` 相同）直接註冊為快速鍵，導致正常打字就會開啟 Tiley。此外，透過「返回」按鈕以外的方式離開設定畫面（點選選單列圖示、切換到其他 App、關閉視窗或「結束 Tiley」）會默默捨棄所有未儲存的變更，舊快速鍵仍保留在 UserDefaults 中並持續生效。現在已清除的快速鍵不再註冊，無論以何種方式離開設定畫面，變更都會被儲存。</li>
-</ul>]]></description>
-            <description xml:lang="zh-Hans"><![CDATA[<h3>修复</h3>
-<ul>
-<li>修复了全局快捷键“显示 Tiley”无法可靠清除或更改的问题。清除后会把内部的“未设置”值（其键码与 `A` 相同）直接注册为快捷键，导致正常打字就会打开 Tiley。此外，通过“返回”按钮以外的方式离开设置界面（点击菜单栏图标、切换到其他应用、关闭窗口或“退出 Tiley”）会悄悄丢弃所有未保存的更改，旧快捷键仍保留在 UserDefaults 中并继续生效。现在已清除的快捷键不再注册，无论以何种方式离开设置界面，更改都会被保存。</li>
-</ul>]]></description>
-            <description xml:lang="ko"><![CDATA[<h3>수정</h3>
-<ul>
-<li>전역 단축키 "Tiley 표시"를 안정적으로 지우거나 변경할 수 없던 문제를 수정했습니다. 단축키를 지우면 내부의 "미설정" 값(키 코드가 `A`와 동일)이 그대로 등록되어 일반 타이핑만으로 Tiley가 열렸습니다. 또한 설정 화면을 뒤로 버튼 이외의 방법(메뉴 막대 아이콘 클릭, 다른 앱으로 전환, 창 닫기, "Tiley 종료")으로 벗어나면 저장되지 않은 변경 사항이 모두 버려져 이전 단축키가 UserDefaults에 남아 계속 동작했습니다. 이제 지운 단축키는 등록되지 않으며, 설정 변경은 어떤 경로로 화면을 벗어나도 저장됩니다.</li>
-</ul>]]></description>
-            <description xml:lang="ja"><![CDATA[<h3>修正</h3>
-<ul>
-<li>グローバルショートカット「Tiley を表示」を確実にクリア・変更できない問題を修正しました。クリアすると内部の「未設定」値（キーコードが `A` と同じ）がそのまま登録され、通常のタイピングで Tiley が開いてしまっていました。また、設定画面を「戻る」ボタン以外の方法（メニューバーアイコンのクリック、他アプリへの切り替え、ウインドウを閉じる、「Tiley を終了」）で離れると、未保存の変更がすべて破棄され、以前のショートカットが UserDefaults に残ったまま有効になっていました。クリアしたショートカットは登録されなくなり、設定の変更はどの経路で画面を離れても保存されるようになりました。</li>
-</ul>]]></description>
-            <description xml:lang="en"><![CDATA[<h3>Fixed</h3>
-<ul>
-<li>The global "Show Tiley" shortcut could not be reliably cleared or changed. Clearing it actually registered a bare `A` key (the internal "no shortcut" value shares its key code with `A`), so ordinary typing opened Tiley. Separately, leaving the settings sheet by any route other than the Back button — clicking the menu bar icon, switching to another app, closing the window, or pressing "Quit Tiley" — silently discarded every unsaved change, so the previous shortcut stayed active and in UserDefaults. A cleared shortcut is now left unregistered, and settings edits are saved on every way out of the sheet.</li>
-</ul>]]></description>
-            <pubDate>Sat, 12 Sep 2026 07:12:17 +0900</pubDate>
-            <sparkle:version>531</sparkle:version>
-            <sparkle:shortVersionString>5.3.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.3/Tiley-5.3.1.zip" length="6448885" type="application/octet-stream" sparkle:edSignature="90/2QYbl2Hx00Fu41pZIbjp6OSeCut0PHpT07jEl7wldJJfg9pogiFr2vDtOmFXu9K1KMr1+yatC0nz5S881Aw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.1/Tiley531-530.delta" sparkle:deltaFrom="530" length="326394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FmdFTe35DBAweGsX10cTlcym5xUI1Fckp0Cgz9Xq0EbqUfLYa6H9a/WRKCxB0EOdC2y/1n2tly8f0jcJqBgNCQ=="/>
-                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.1/Tiley531-521.delta" sparkle:deltaFrom="521" length="1263838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="36a4iclrvEdBr6yzR8RuAwixuBvsVNEHc1BP7NTGDqkQpwEqh0T1n/NNRc/0pkWt5PwViGJMgW0myPSoGhD4Ag=="/>
-                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.1/Tiley531-520.delta" sparkle:deltaFrom="520" length="1266482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AvbLsVywnlcJQSiC6+gFUEpR12ADAa29bwO/Rqo6d+oGeh0LcRJQDpF0MIPRBEsubATkw5hS51bQ5CzAeNflCQ=="/>
-                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.1/Tiley531-519.delta" sparkle:deltaFrom="519" length="2409370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p/UcUJv0d182fX56OrQD0kEBjbYF8vOk99ei4xZX4vmufsa3Y56qtDIBanptg5a/04bNWA1gaiuolOvV2YbCDQ=="/>
-                <enclosure url="https://github.com/yusuke/tiley/releases/download/v5.3.1/Tiley531-518.delta" sparkle:deltaFrom="518" length="2411034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1TxzDtZv36tkotZCOOWd3DWN+tjBBTu3Y9TXZyegvGazrNYVn6OUj5DM1Pt71r67k2DOjXsje2gdHbj0zuHcBQ=="/>
             </sparkle:deltas>
         </item>
     </channel>

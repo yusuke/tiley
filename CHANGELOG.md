@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.3.4] - 2026-12-19
+
 ### Fixed
 
 - Clicking the menu bar icon could open Tiley's window next to the Dock instead of below the icon.
@@ -952,7 +954,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - Localization: English, Japanese, Korean, Simplified Chinese, Traditional Chinese
 
 
-[Unreleased]: https://github.com/yusuke/tiley/compare/v5.3.3...HEAD
+[Unreleased]: https://github.com/yusuke/tiley/compare/v5.3.4...HEAD
+[5.3.4]: https://github.com/yusuke/tiley/releases/tag/v5.3.4
 [5.3.3]: https://github.com/yusuke/tiley/releases/tag/v5.3.3
 [5.3.2]: https://github.com/yusuke/tiley/releases/tag/v5.3.2
 [5.3.1]: https://github.com/yusuke/tiley/releases/tag/v5.3.1
