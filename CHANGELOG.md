@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Clicking the menu bar icon could open Tiley's window next to the Dock instead of below the icon.
+
 ## [5.3.3] - 2026-12-19
 
 ### Added

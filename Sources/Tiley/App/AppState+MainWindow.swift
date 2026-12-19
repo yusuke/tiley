@@ -29,13 +29,23 @@ extension AppState {
             return
         }
 
+        // A reopen event can also arrive right after a menu bar icon click
+        // (the click activates the app, and AppKit may then deliver
+        // kAEReopenApplication). The grid is already on screen, anchored to
+        // the menu bar icon; re-running the Dock-anchored open here would
+        // move the window next to the Dock. Just bring it forward instead.
+        if isShowingLayoutGrid, mainWindowControllers.values.contains(where: { $0.isVisible }) {
+            NSApp.activate(ignoringOtherApps: true)
+            return
+        }
+
         // The sidebar is about to be populated from the cache; mark the list
         // as non-authoritative until the deferred refresh lands so a shortcut
         // or preset click fired in the meantime waits for it.
         pendingWindowListRefreshActions.removeAll()
         isWindowListRefreshInFlight = true
 
-        if showNearIcon {
+        if showNearIcon, dockIconVisible {
             let mousePos = NSEvent.mouseLocation
             if let screen = NSScreen.screens.first(where: { $0.frame.contains(mousePos) }) {
                 let sf = screen.frame
@@ -43,14 +53,22 @@ extension AppState {
                 let dockOnBottom = vf.minY - sf.minY > 1
                 let dockOnLeft = vf.minX - sf.minX > 1
                 let dockOnRight = sf.maxX - vf.maxX > 1
-                if dockOnBottom {
-                    triggerIconCenter = NSPoint(x: mousePos.x, y: vf.minY)
-                } else if dockOnRight {
-                    triggerIconCenter = NSPoint(x: vf.maxX, y: mousePos.y)
-                } else if dockOnLeft {
-                    triggerIconCenter = NSPoint(x: vf.minX, y: mousePos.y)
+                // Anchor to the Dock only when the pointer is actually over
+                // the Dock area (e.g. not when relaunched from Finder or
+                // Spotlight, or when the reopen came from a menu bar click).
+                var anchor: (point: NSPoint, edge: BubbleArrowEdge)?
+                if dockOnBottom, mousePos.y < vf.minY {
+                    anchor = (NSPoint(x: mousePos.x, y: vf.minY), .bottom)
+                } else if dockOnRight, mousePos.x > vf.maxX {
+                    anchor = (NSPoint(x: vf.maxX, y: mousePos.y), .trailing)
+                } else if dockOnLeft, mousePos.x < vf.minX {
+                    anchor = (NSPoint(x: vf.minX, y: mousePos.y), .leading)
                 }
-                triggerIconDisplayID = screen.displayID
+                if let anchor {
+                    triggerIconCenter = anchor.point
+                    triggerIconEdge = anchor.edge
+                    triggerIconDisplayID = screen.displayID
+                }
             }
         }
         if !isShowingLayoutGrid {

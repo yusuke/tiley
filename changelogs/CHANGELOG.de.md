@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Behoben
+
+- Ein Klick auf das Menüleistensymbol konnte das Tiley-Fenster neben dem Dock statt unter dem Symbol öffnen.
+
 ## [5.3.3] - 2026-12-19
 
 ### Hinzugefügt

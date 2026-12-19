@@ -258,6 +258,12 @@ final class AppState: NSObject, NSMenuDelegate {
     @ObservationIgnored var triggerIconCenter: NSPoint?
     /// The display ID of the screen where the icon trigger occurred.
     @ObservationIgnored var triggerIconDisplayID: CGDirectDisplayID?
+    /// Which side of the window the trigger icon sits on (menu bar icon →
+    /// `.top`, Dock → the Dock's edge). Recorded explicitly by the click
+    /// handlers because inferring it from `triggerIconCenter` and the visible
+    /// frame breaks when the status item's window extends slightly below the
+    /// visible frame's top (the window then opened next to the Dock).
+    @ObservationIgnored var triggerIconEdge: BubbleArrowEdge?
 
     /// Which edge of the main window the bubble arrow should appear on.
     /// Set by MainWindowController when positioning near a trigger icon; nil when no arrow.
@@ -2255,6 +2261,7 @@ final class AppState: NSObject, NSMenuDelegate {
         if showNearIcon, let buttonWindow = statusItem?.button?.window {
             let buttonFrame = buttonWindow.frame
             triggerIconCenter = NSPoint(x: buttonFrame.midX, y: buttonFrame.minY)
+            triggerIconEdge = .top
             triggerIconDisplayID = NSScreen.screens.first(where: {
                 $0.frame.contains(NSPoint(x: buttonFrame.midX, y: buttonFrame.midY))
             })?.displayID

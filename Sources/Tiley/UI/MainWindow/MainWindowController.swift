@@ -414,6 +414,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate {
             computeBubbleArrow(origin: origin, size: targetSize, iconCenter: iconCenter, visibleFrame: visibleFrame)
             appState.triggerIconCenter = nil
             appState.triggerIconDisplayID = nil
+            appState.triggerIconEdge = nil
         } else {
             // Do NOT clear appState.bubbleArrowEdge here — with multiple displays,
             // another controller (the one on the icon's display) may have just
@@ -434,7 +435,8 @@ final class MainWindowController: NSWindowController, NSWindowDelegate {
         var originX: CGFloat
         var originY: CGFloat
 
-        if iconCenter.y >= visibleFrame.maxY {
+        let edge = iconEdge(iconCenter: iconCenter, visibleFrame: visibleFrame)
+        if edge == .top {
             // Menu bar icon (above visible frame) — window hangs below icon.
             // Shift left so the miniature screen (right panel) is centered
             // on the icon, not the whole window. The bubble-arrow triangle
@@ -443,11 +445,11 @@ final class MainWindowController: NSWindowController, NSWindowDelegate {
             let contentOffset = (Self.sidebarWidth + 1) / 2
             originX = iconCenter.x - size.width / 2 - contentOffset
             originY = visibleFrame.maxY - size.height - margin
-        } else if iconCenter.y <= visibleFrame.minY {
+        } else if edge == .bottom {
             // Dock at bottom — window sits just above Dock
             originX = iconCenter.x - size.width / 2
             originY = visibleFrame.minY + margin
-        } else if iconCenter.x >= visibleFrame.maxX {
+        } else if edge == .trailing {
             // Dock on right — window to the left of Dock
             originX = visibleFrame.maxX - size.width - margin
             originY = iconCenter.y - size.height / 2
@@ -475,22 +477,20 @@ final class MainWindowController: NSWindowController, NSWindowDelegate {
         let edge: BubbleArrowEdge
         var fraction: CGFloat
 
-        if iconCenter.y >= visibleFrame.maxY {
+        edge = iconEdge(iconCenter: iconCenter, visibleFrame: visibleFrame)
+        switch edge {
+        case .top:
             // Menu bar — arrow on the top edge (SwiftUI top = AppKit maxY)
-            edge = .top
             fraction = (iconCenter.x - origin.x) / size.width
-        } else if iconCenter.y <= visibleFrame.minY {
+        case .bottom:
             // Dock at bottom — arrow on the bottom edge
-            edge = .bottom
             fraction = (iconCenter.x - origin.x) / size.width
-        } else if iconCenter.x >= visibleFrame.maxX {
+        case .trailing:
             // Dock on right — arrow on the trailing edge
-            edge = .trailing
             // AppKit Y is bottom-up; SwiftUI fraction from top
             fraction = 1.0 - (iconCenter.y - origin.y) / size.height
-        } else {
+        case .leading:
             // Dock on left — arrow on the leading edge
-            edge = .leading
             fraction = 1.0 - (iconCenter.y - origin.y) / size.height
         }
         fraction = min(max(fraction, 0.1), 0.9)
@@ -674,11 +674,23 @@ final class MainWindowController: NSWindowController, NSWindowDelegate {
               let iconDisplayID = appState.triggerIconDisplayID,
               displayID == nil || iconDisplayID == displayID,
               let visibleFrame, !visibleFrame.equalTo(.zero) else { return nil }
+        if let edge = appState.triggerIconEdge { return edge }
         if iconCenter.y >= visibleFrame.maxY { return .top }
         if iconCenter.y <= visibleFrame.minY { return .bottom }
         if iconCenter.x >= visibleFrame.maxX { return .trailing }
         if iconCenter.x <= visibleFrame.minX { return .leading }
         return nil
+    }
+
+    /// The side of the window the trigger icon is on: the edge recorded by
+    /// the click handler, or — when none was recorded — one inferred from
+    /// where the icon sits relative to the visible frame.
+    private func iconEdge(iconCenter: NSPoint, visibleFrame: CGRect) -> BubbleArrowEdge {
+        if let edge = appState?.triggerIconEdge { return edge }
+        if iconCenter.y >= visibleFrame.maxY { return .top }
+        if iconCenter.y <= visibleFrame.minY { return .bottom }
+        if iconCenter.x >= visibleFrame.maxX { return .trailing }
+        return .leading
     }
 
     /// Returns the size that the main (grid) window would use for the given frames.

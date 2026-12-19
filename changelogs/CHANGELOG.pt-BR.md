@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Corrigido
+
+- Clicar no ícone da barra de menus podia abrir a janela do Tiley ao lado do Dock em vez de abaixo do ícone.
+
 ## [5.3.3] - 2026-12-19
 
 ### Adicionado
